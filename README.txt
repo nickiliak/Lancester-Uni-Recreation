@@ -1,0 +1,1 @@
+Preferred browser to open project: Microsoft Edge.
